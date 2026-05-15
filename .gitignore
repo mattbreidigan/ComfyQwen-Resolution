@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# VSCode
+.vscode/
+
+# Mac/Windows
+.DS_Store
+Thumbs.db
+
+# ComfyUI temp
+*.safetensors
+*.ckpt
+outputs/
+
+env/
+venv/
+.venv/
